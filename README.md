@@ -1,4 +1,4 @@
-# lab_11_Horoshun
+# lab_11-13_Horoshun
 1. Створення Data View (logs-demo):<img width="1024" height="640" alt="image" src="https://github.com/user-attachments/assets/5d0fc05b-83c3-4c4c-b936-62aa1ee9c673" />                                                                       2. Перегляд усіх тестових логів у Discover:<img width="1024" height="640" alt="image" src="https://github.com/user-attachments/assets/96017f23-533a-4ee5-bc49-81abccef0150" />
 3. Завдання 1 — фільтр за рівнем level: INFO:<img width="1024" height="640" alt="image" src="https://github.com/user-attachments/assets/584968aa-c8be-49d6-9f6b-a96cf47b14eb" />
 4. Завдання 1 — фільтр за рівнем level: WARN:<img width="1024" height="640" alt="image" src="https://github.com/user-attachments/assets/3c7d04d6-845e-49c6-bea0-40e03d23b091" />
